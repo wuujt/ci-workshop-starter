@@ -6,7 +6,7 @@ export function validateCourse(grade: number, ects: number): string | null {
     return `Ocena musi być jedną z: ${ALLOWED_GRADES.join(", ")}`;
   }
   if (!Number.isInteger(ects) || ects <= 0) {
-    return "ECTS musi być dodatnią liczbą całkowitą";
+    return "ECTS musi być dodatnią liczbą całkowitą!";
   }
   return null;
 }
