@@ -1,4 +1,4 @@
-export const ALLOWED_GRADES = [2, 3, 3.5, 4, 4.5, 5];
+export const ALLOWED_GRADES = [2, 3, 3.5, 4, 4.5, 5, 6];
 
 /** Returns an error message for an invalid course row, or null when the row is valid. */
 export function validateCourse(grade: number, ects: number): string | null {
